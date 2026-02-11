@@ -1,0 +1,50 @@
+# Ignore WoW addon development files
+*.bak
+*.orig
+*.swp
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Ignore build artifacts
+*.zip
+*.7z
+release/
+dist/
+
+# Ignore local test data
+SavedVariables/
+WTF/
+
+# Ignore logs
+*.log
+*.txt
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp
+
+# But don't ignore .toc files
+!*.toc
+
+# Don't ignore documentation
+!README.md
+!CHANGELOG.md
+!LICENSE.md
+!API.md
+!CONTRIBUTING.md
+
+# Don't ignore config files
+!.editorconfig
+!.luacheckrc
+!.gitignore
+!.gitattributes

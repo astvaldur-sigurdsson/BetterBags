@@ -1,0 +1,20 @@
+<Ui>
+	<Include file="..\..\libs\main.xml"/>
+	<Include file="..\..\localization\localization.xml"/>
+
+	<!-- Load new modules first -->
+	<Script file="constants.lua"/>
+	<Script file="error-handler.lua"/>
+	<Script file="bag-iterator.lua"/>
+	<Script file="filters.lua"/>
+	<Script file="settings-migration.lua"/>
+	<Script file="api.lua"/>
+	
+	<!-- Load core files -->
+	<Script file="main.lua"/>
+	<Script file="pricing.lua"/>
+	<Script file="spotlight.lua"/>
+  	<Script file="defaults.lua"/>
+	<Script file="tests.lua"/>
+	<Script file="tests-extended.lua"/>
+</Ui>
