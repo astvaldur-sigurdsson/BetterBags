@@ -406,3 +406,21 @@ function BetterBags:Print(text, channel)
 		frame = _G['ChatFrame' .. i]
 	end
 end
+
+
+--[[ Slash Commands ]]--
+
+---Handle /bb slash command
+local function HandleSlashCommand(msg)
+	-- Load config addon and open settings
+	if C.AddOns.LoadAddOn('BetterBags_Config') then
+		BetterBags.Options:Open()
+	else
+		BetterBags:Print("Failed to load BetterBags configuration", 'LOOT')
+	end
+end
+
+-- Register slash command
+SLASH_BETTERBAGS1 = "/bb"
+SLASH_BETTERBAGS2 = "/betterbags"
+SlashCmdList["BETTERBAGS"] = HandleSlashCommand
